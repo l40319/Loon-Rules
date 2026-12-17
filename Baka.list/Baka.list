@@ -1,0 +1,12 @@
+# Baka AniBaka
+# 日本节点专属分流
+
+DOMAIN,dau.anibaka.com,日本节点
+DOMAIN,www.anibaka.com,日本节点
+DOMAIN,version.anibaka.com,日本节点
+DOMAIN,app.anibaka.com,日本节点
+DOMAIN,bgm.anibaka.com,日本节点
+DOMAIN,p1.anibaka.com,日本节点
+DOMAIN,gh.dpik.top,日本节点
+DOMAIN,raw.githubusercontent.com,日本节点
+DOMAIN,cdn.jsdelivr.net,日本节点
